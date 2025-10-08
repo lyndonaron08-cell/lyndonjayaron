@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lyndon's Portfolio</title>
+  <style>
+    :root {
+      --bg-image: url("sunset.jpg"); /* Dark mode default */
+      --text: #e6eef3;
+      --muted: #9aa7b2;
+      --card: rgba(0,0,0,0.55);
+    }
+    body.light {
+      --bg-image: url("sunrise.jpg");
+      --text: #1a1a1a;
+      --muted: #555;
+      --card: rgba(255,255,255,0.85);
+    }
+    body {
+      margin:0;
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-image) no-repeat center center fixed;
+      background-size: cover;
+      color: var(--text);
+      transition: background 1s ease, color 0.5s ease;
+    }
+    header, nav, section, footer {
+      background: var(--card);
+      border-radius: 10px;
+      margin: 12px auto;
+      padding: 16px;
+      transition: background 0.8s ease, color 0.5s ease;
+      width: min(92%, 1100px);
+    }
+    header .profile-box {
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:12px;
+      text-align:center;
+    }
+    header img {
+      width:100px;
+      height:100px;
+      border-radius:50%;
+      object-fit:cover;
+      cursor:pointer;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.6);
+    }
+    .theme-toggle {
+      margin-left: auto;
+      cursor: pointer;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      background: rgba(255,255,255,0.15);
+      color: var(--text);
+      transition: background 0.3s;
+    }
+    .theme-toggle:hover {
+      background: rgba(255,255,255,0.3);
+    }
+    a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s, text-shadow 0.3s;
+    }
+    a:hover {
+      color: var(--muted);
+      text-shadow: 0 0 6px rgba(255,255,255,0.4);
+    }
+    section h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+    .image-group {
+      text-align: center; /* centers all images inside */
+      margin-bottom: 20px; /* spacing between groups */
+    }
+    .image-box {
+      display: inline-block;
+      text-align: center;
+      margin: 8px;
+    }
+    .image-box img {
+      width: 120px;   /* normal size */
+      height: 120px;  /* normal size */
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+    }
+    footer {
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="profile-box">
+      <img src="profile.jpg" alt="Profile Picture" class="clickable-pic">
+      <h1>Lyndon Jay V. Aron</h1>
+      <p>Born: September 6, 2004 | Age: 21 | Height: 5’8”</p>
+      <p>Passion: Basketball 🏀</p>
+      <p>Strengths: Adaptability, Teamwork, Perseverance</p>
+      <p>Mindset: Goal-oriented, Open-minded, Growth-driven</p>
+    </div>
+  </header>
+
+  <nav>
+    <div style="display:flex; gap:18px; align-items:center;">
+      <a href="#about">About</a>
+      <a href="#favorites">Favorites</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-toggle" id="themeBtn">🌅 Light Mode</button>
+    </div>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Lyndon, welcome to my portfolio. I am 21 years old, passionate about basketball, and always striving for growth and improvement. With strengths in adaptability, teamwork, and perseverance, I aim to achieve my goals with a positive and open mindset.</p>
+  </section>
+
+  <section id="favorites">
+    <h2>🎵 Top 3 Song Artists</h2>
+    <div class="image-group">
+      <div class="image-box">
+        <img src="artist1.jpg" alt="Artist 1">
+        <p>Artist Name</p>
+      </div>
+      <div class="image-box">
+        <img src="artist2.jpg" alt="Artist 2">
+        <p>Artist Name</p>
+      </div>
+      <div class="image-box">
+        <img src="artist3.jpg" alt="Artist 3">
+        <p>Artist Name</p>
+      </div>
+    </div>
+
+    <h2>🎌 Top 3 Animes</h2>
+    <div class="image-group">
+      <div class="image-box">
+        <img src="anime1.jpg" alt="Anime 1">
+        <p>Anime Title</p>
+      </div>
+      <div class="image-box">
+        <img src="anime2.jpg" alt="Anime 2">
+        <p>Anime Title</p>
+      </div>
+      <div class="image-box">
+        <img src="anime3.jpg" alt="Anime 3">
+        <p>Anime Title</p>
+      </div>
+    </div>
+
+    <h2>🎥 Top 3 Movies</h2>
+    <div class="image-group">
+      <div class="image-box">
+        <img src="movie1.jpg" alt="Movie 1">
+        <p>Movie Title</p>
+      </div>
+      <div class="image-box">
+        <img src="movie2.jpg" alt="Movie 2">
+        <p>Movie Title</p>
+      </div>
+      <div class="image-box">
+        <img src="movie3.jpg" alt="Movie 3">
+        <p>Movie Title</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:your-email@gmail.com">your-email@gmail.com</a></p>
+    <p>IG: <a href="#">@yourusername</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Lyndon Jay V. Aron | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const themeBtn = document.getElementById("themeBtn");
+    themeBtn.addEventListener("click", () => {
+      document.body.classList.toggle("light");
+      if (document.body.classList.contains("light")) {
+        themeBtn.textContent = "🌆 Dark Mode";
+      } else {
+        themeBtn.textContent = "🌅 Light Mode";
+      }
+    });
+  </script>
+</body>
+</html>
+
+
